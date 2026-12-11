@@ -449,7 +449,7 @@ else:
 
 
 
-# CSS DESIGN — SMARTSTOCK AI ROYAL PURPLE DASHBOARD
+# CSS PURPLE DASHBOARD 😭😭🙏
 # =========================================================
 
 st.markdown("""
