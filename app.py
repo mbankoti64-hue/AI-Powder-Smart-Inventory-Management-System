@@ -2454,5 +2454,5 @@ elif page == "🔔 Alerts":
 elif page == "⚙️ Settings":
 
     settings_page()
-
+SALE BACKCHODI KR DI N
 
